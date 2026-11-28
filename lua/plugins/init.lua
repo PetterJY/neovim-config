@@ -32,6 +32,9 @@ vim.pack.add({
   'https://github.com/mason-org/mason-lspconfig.nvim',
   'https://github.com/seblyng/roslyn.nvim',
 
+  -- Unity
+  'https://github.com/insprill/unity-nvim-adapter',
+
   -- Markdown rendering
   {
     src = 'https://github.com/MeanderingProgrammer/render-markdown.nvim',
